@@ -1,0 +1,15 @@
+Teste Projeto 1:
+cd "C:\Users\Miquéias\Documents\AR Softworks\Projeto - RPG"
+
+Teste Projeto 2:
+
+Acessar a pasta do projeto: 
+Step 1: E:
+
+Step 2: cd "E:\Copa 32"
+
+Iniciar o Servidor Python:
+Step 1 - Terminal 1: uvicorn server:app --host 0.0.0.0 --port 3001
+
+Iniciar o Ngrok (expõe para internet):
+Step 2 - Terminal 2: ngrok http 3001
